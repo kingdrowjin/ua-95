@@ -1,0 +1,80 @@
+/* ===== UA-95 Admin panel ===== */
+.adm{min-height:100vh;background:#0b1120;color:#dbe3f4;font-family:Inter,system-ui,sans-serif;display:flex}
+.adm *{box-sizing:border-box}
+
+/* Sidebar */
+.adm-side{width:240px;flex:0 0 240px;background:#070b16;border-right:1px solid rgba(255,255,255,.08);
+  display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+.adm-brand{display:flex;align-items:center;gap:12px;padding:22px 20px;font-family:Sora,sans-serif;font-weight:800;font-size:1.2rem;color:#fff;border-bottom:1px solid rgba(255,255,255,.07)}
+.adm-brand .logo{width:40px;height:40px;border-radius:11px;background:linear-gradient(120deg,#3b82f6,#8b5cf6);display:grid;place-items:center;font-size:.8rem}
+.adm-nav{padding:14px 12px;display:flex;flex-direction:column;gap:4px;flex:1;overflow:auto}
+.adm-nav a{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:10px;color:#9aa8c7;font-weight:500;font-size:.93rem;cursor:pointer;text-decoration:none}
+.adm-nav a:hover{background:rgba(255,255,255,.05);color:#fff}
+.adm-nav a.active{background:linear-gradient(120deg,rgba(59,130,246,.25),rgba(139,92,246,.25));color:#fff}
+.adm-nav a .badge{margin-left:auto;background:#ef4444;color:#fff;border-radius:20px;font-size:.7rem;padding:1px 8px;font-weight:700}
+.adm-side .foot{padding:14px;border-top:1px solid rgba(255,255,255,.07)}
+
+/* Main */
+.adm-main{flex:1;min-width:0;display:flex;flex-direction:column}
+.adm-top{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;border-bottom:1px solid rgba(255,255,255,.07)}
+.adm-top h1{margin:0;font-family:Sora,sans-serif;font-size:1.3rem;color:#fff}
+.adm-body{padding:28px;max-width:1100px;width:100%}
+.adm-muted{color:#7e8db3}
+
+/* Buttons */
+.ab{border:0;border-radius:10px;padding:10px 18px;font-weight:600;font-family:Inter;cursor:pointer;font-size:.9rem;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.ab-primary{background:linear-gradient(120deg,#3b82f6,#8b5cf6);color:#fff}
+.ab-ghost{background:rgba(255,255,255,.07);color:#cdd8f5}
+.ab-danger{background:rgba(239,68,68,.15);color:#fca5a5}
+.ab-sm{padding:7px 12px;font-size:.82rem}
+.ab:hover{filter:brightness(1.08)}
+
+/* Cards / table */
+.adm-card{background:#0f1830;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:18px;margin-bottom:16px}
+.adm-row{display:flex;gap:14px;align-items:center;padding:14px;border:1px solid rgba(255,255,255,.07);border-radius:12px;background:#0f1830;margin-bottom:10px}
+.adm-row .thumb{width:54px;height:54px;border-radius:10px;object-fit:cover;flex:0 0 54px;background:#1b2444}
+.adm-row .grow{flex:1;min-width:0}
+.adm-row .grow b{color:#fff;display:block}
+.adm-row .grow span{color:#8a97b4;font-size:.85rem}
+.adm-row .acts{display:flex;gap:8px}
+.adm-empty{padding:40px;text-align:center;color:#7e8db3;border:1px dashed rgba(255,255,255,.12);border-radius:14px}
+
+/* Form */
+.adm-form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.adm-form .full{grid-column:1/-1}
+.adm-form label{display:block;font-size:.8rem;font-weight:600;color:#aebbdc;margin-bottom:6px}
+.adm-form input,.adm-form textarea,.adm-form select{width:100%;padding:11px 13px;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:#0b1120;color:#fff;font:inherit}
+.adm-form input:focus,.adm-form textarea:focus,.adm-form select:focus{outline:none;border-color:#3b82f6}
+.adm-form .check{display:flex;align-items:center;gap:9px}
+.adm-form .check input{width:auto}
+.adm-actions{display:flex;gap:10px;margin-top:16px}
+
+/* Login */
+.adm-login{min-height:100vh;display:grid;place-items:center;background:#070b16;padding:20px}
+.adm-login .box{width:100%;max-width:400px;background:#0f1830;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:34px}
+.adm-login h1{font-family:Sora;color:#fff;font-size:1.5rem;margin:0 0 6px}
+.adm-login .box label{display:block;font-size:.82rem;color:#aebbdc;margin:14px 0 6px}
+.adm-login .box input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:#0b1120;color:#fff;font:inherit}
+.adm-login .err{color:#fca5a5;background:rgba(239,68,68,.12);padding:10px 14px;border-radius:10px;margin-top:14px;font-size:.88rem}
+.adm-login .ab{width:100%;justify-content:center;margin-top:18px;padding:13px}
+
+/* Notice */
+.adm-notice{background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.3);color:#fcd34d;padding:16px 20px;border-radius:14px;margin-bottom:20px;font-size:.9rem;line-height:1.6}
+.adm-notice code{background:rgba(0,0,0,.3);padding:2px 6px;border-radius:5px}
+
+/* Stat tiles */
+.adm-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:24px}
+.adm-stat{background:#0f1830;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:20px}
+.adm-stat .n{font-family:Sora;font-size:1.9rem;font-weight:800;color:#fff}
+.adm-stat .l{color:#8a97b4;font-size:.85rem}
+
+.adm-mini{background:#0b1120;color:#cdd8f5;border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:6px 10px;font:inherit;font-size:.82rem}
+.adm-toast{position:fixed;bottom:24px;right:24px;background:#10b981;color:#fff;padding:12px 20px;border-radius:12px;font-weight:600;box-shadow:0 14px 30px -10px rgba(16,185,129,.6);z-index:50}
+
+@media(max-width:780px){
+  .adm{flex-direction:column}
+  .adm-side{width:100%;height:auto;position:static;flex-direction:row;flex-wrap:wrap}
+  .adm-nav{flex-direction:row;flex-wrap:wrap}
+  .adm-form{grid-template-columns:1fr}
+  .adm-stats{grid-template-columns:1fr 1fr}
+}
