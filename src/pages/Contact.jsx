@@ -15,7 +15,7 @@ const RULES = {
 const INFO = [
   { icon: 'fa-location-dot', h: 'The Office', body: <>Your Street Address,<br />Your City, Your Country</> },
   { icon: 'fa-phone', h: 'Phone', body: '+1 (000) 000-0000' },
-  { icon: 'fa-envelope', h: 'Email', body: <a href="mailto:info@ua-95.com">info@ua-95.com</a> },
+  { icon: 'fa-envelope', h: 'Email', body: <a href="mailto:contact@ua95.qzz.io">contact@ua95.qzz.io</a> },
   { icon: 'fa-clock', h: 'Business Hours', body: <>Mon – Fri: 9am to 6pm<br />Sat &amp; Sun: Closed</> },
 ]
 
@@ -48,7 +48,7 @@ export default function Contact() {
       setBusy(true)
       const { error } = await supabase.from('messages').insert(values)
       setBusy(false)
-      if (error) { log.error('Contact submit failed: ' + error.message); setError('Could not send right now. Please email us at info@ua-95.com'); return }
+      if (error) { log.error('Contact submit failed: ' + error.message); setError('Could not send right now. Please email us at contact@ua95.qzz.io'); return }
     }
     log.info('Contact message saved')
     setSent(true)

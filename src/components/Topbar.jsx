@@ -3,7 +3,7 @@ export default function Topbar() {
     <div className="topbar">
       <div className="container">
         <div>
-          <i className="fa-solid fa-envelope"></i> info@ua-95.com &nbsp;&nbsp;
+          <i className="fa-solid fa-envelope"></i> contact@ua95.qzz.io &nbsp;&nbsp;
           <i className="fa-solid fa-phone"></i> +1 (000) 000-0000
         </div>
         <div>

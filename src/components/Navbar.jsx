@@ -27,7 +27,7 @@ export default function Navbar() {
       <div className="container">
         <Link to="/" className="brand" onClick={() => setOpen(false)}>
           <span className="logo">U95</span>
-          <span>UA-95<small>Technology Partner</small></span>
+          <span>UA-95 Infotech<small>Technology Partner</small></span>
         </Link>
         <button className="nav-toggle" aria-label="Menu" onClick={() => setOpen((o) => !o)}>
           <i className={`fa-solid ${open ? 'fa-xmark' : 'fa-bars'}`}></i>

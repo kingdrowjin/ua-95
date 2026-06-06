@@ -9,7 +9,7 @@ export default function Footer() {
           <div>
             <Link to="/" className="brand">
               <span className="logo">U95</span>
-              <span>UA-95<small>Technology Partner</small></span>
+              <span>UA-95 Infotech<small>Technology Partner</small></span>
             </Link>
             <p style={{ marginTop: 18 }}>
               A software systems integrator delivering enterprise applications, big-data analytics and IT outsourcing.
@@ -48,12 +48,12 @@ export default function Footer() {
             <ul>
               <li><i className="fa-solid fa-location-dot"></i> &nbsp;Your Street, Your City</li>
               <li><i className="fa-solid fa-phone"></i> &nbsp;+1 (000) 000-0000</li>
-              <li><i className="fa-solid fa-envelope"></i> &nbsp;<a href="mailto:info@ua-95.com">info@ua-95.com</a></li>
+              <li><i className="fa-solid fa-envelope"></i> &nbsp;<a href="mailto:contact@ua95.qzz.io">contact@ua95.qzz.io</a></li>
             </ul>
           </div>
         </div>
         <div className="bottom">
-          <span>{year} &copy; UA-95. All Rights Reserved.</span>
+          <span>{year} &copy; UA-95 Infotech. All Rights Reserved.</span>
           <span><a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Terms of Service</a></span>
         </div>
       </div>

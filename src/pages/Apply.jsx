@@ -69,7 +69,7 @@ export default function Apply() {
       const { error: upErr } = await supabase.storage.from('resumes').upload(path, file, { contentType: file.type })
       if (upErr) {
         log.error('Resume upload failed: ' + upErr.message)
-        setStatus('error'); setServerErr('Could not upload your resume. Please try a smaller PDF or email us at info@ua-95.com')
+        setStatus('error'); setServerErr('Could not upload your resume. Please try a smaller PDF or email us at contact@ua95.qzz.io')
         return
       }
       resume_path = path
@@ -79,7 +79,7 @@ export default function Apply() {
       const { error } = await supabase.from('applications').insert({ ...values, resume: file?.name || null, resume_path })
       if (error) {
         log.error('Application insert failed: ' + error.message)
-        setStatus('error'); setServerErr('Could not submit right now. Please email your application to info@ua-95.com')
+        setStatus('error'); setServerErr('Could not submit right now. Please email your application to contact@ua95.qzz.io')
         return
       }
     }
